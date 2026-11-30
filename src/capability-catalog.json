@@ -930,7 +930,7 @@
   {
     "id": "com.framers.integrations.notion",
     "name": "Notion",
-    "description": "A public Notion connection's OAuth for a host that keeps its own grant, and pages written as typed plain-text blocks inside Notion's request limits",
+    "description": "A public Notion connection's OAuth for a host that keeps its own grant, pages written as typed plain-text blocks inside Notion's request limits, and the pages a person shared with the connection read as Markdown text",
     "category": "integrations",
     "tools": [
       "notion"
@@ -1293,7 +1293,7 @@
   {
     "id": "com.framers.research.web-search",
     "name": "Web Search Extension",
-    "description": "Multi-provider web search for AgentOS: by default the first configured provider that returns without an error, even with no results (Serper, Tavily, Brave, SerpAPI, Firecrawl, SearXNG, then DuckDuckGo); with multiSearch, every configured provider and DuckDuckGo in parallel, deduplicated by URL and ranked by cross-provider agreement; English Wikipedia, with no key, when a host enables it, pinned or with multiSearch; plus research aggregation and fact-checking",
+    "description": "Multi-provider web search for AgentOS: by default the first configured provider that returns without an error, even with no results (Serper, Tavily, Brave, SerpAPI, Firecrawl, SearXNG, then DuckDuckGo); with multiSearch, every configured provider and DuckDuckGo in parallel (or the providers a host names, with or without DuckDuckGo, each with its outcome), deduplicated by URL and ranked by cross-provider agreement; English Wikipedia, with no key, when a host enables it, pinned or with multiSearch; plus research aggregation and fact-checking",
     "category": "productivity",
     "tools": [
       "web_search",
