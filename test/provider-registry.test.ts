@@ -75,11 +75,11 @@ describe('PROVIDER_CATALOG specific providers', () => {
     expect(entry!.smallModel).toBe('gpt-4o-mini');
   });
 
-  it('anthropic: claude-sonnet-4-6 default, claude-haiku-4-5-20251001 small', () => {
+  it('anthropic: claude-sonnet-5-5 default, claude-haiku-5-5 small', () => {
     const entry = PROVIDER_CATALOG.find((e) => e.providerId === 'anthropic');
     expect(entry).toBeDefined();
-    expect(entry!.defaultModel).toBe('claude-sonnet-4-6');
-    expect(entry!.smallModel).toBe('claude-haiku-4-5-20251001');
+    expect(entry!.defaultModel).toBe('claude-sonnet-5-5');
+    expect(entry!.smallModel).toBe('claude-haiku-5-5');
   });
 
   it('ollama: llama3 default, llama3.2:3b small', () => {
@@ -89,11 +89,11 @@ describe('PROVIDER_CATALOG specific providers', () => {
     expect(entry!.smallModel).toBe('llama3.2:3b');
   });
 
-  it('gemini: gemini-2.0-flash default, gemini-2.0-flash-lite small', () => {
+  it('gemini: gemini-3.8-flash default, gemini-3.5-flash-lite small', () => {
     const entry = PROVIDER_CATALOG.find((e) => e.providerId === 'gemini');
     expect(entry).toBeDefined();
-    expect(entry!.defaultModel).toBe('gemini-2.0-flash');
-    expect(entry!.smallModel).toBe('gemini-2.0-flash-lite');
+    expect(entry!.defaultModel).toBe('gemini-3.8-flash');
+    expect(entry!.smallModel).toBe('gemini-3.5-flash-lite');
   });
 });
 
