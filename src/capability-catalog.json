@@ -1567,7 +1567,7 @@
   {
     "id": "com.framers.voice.diarization",
     "name": "@framers/agentos-ext-diarization",
-    "description": "Speaker diarization with provider delegation and local spectral-centroid clustering",
+    "description": "Speaker diarization from STT provider labels, with an experimental local backend",
     "category": "uncategorized",
     "tools": [],
     "requiredSecrets": []
