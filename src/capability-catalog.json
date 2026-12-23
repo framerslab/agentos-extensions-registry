@@ -965,7 +965,7 @@
   {
     "id": "com.framers.media.image-search",
     "name": "Image Search Extension",
-    "description": "Search for stock photos from Pexels, Unsplash, and Pixabay with automatic fallback",
+    "description": "Search for stock photos through a stock media API, or from Pexels, Unsplash, and Pixabay with your own keys",
     "category": "media",
     "tools": [
       "image_search"
@@ -990,6 +990,17 @@
     "tools": [
       "omdb_search",
       "omdb_details"
+    ],
+    "requiredSecrets": []
+  },
+  {
+    "id": "com.framers.media.stock-media",
+    "name": "Stock Media",
+    "description": "Licensed stock photos and clips for AgentOS agents through a stock media API, with a credit, a licence and schema.org fields on every result",
+    "category": "media",
+    "tools": [
+      "stock_search",
+      "stock_item"
     ],
     "requiredSecrets": []
   },
